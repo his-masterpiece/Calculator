@@ -4,7 +4,10 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 It is A [web-based] calculator that performs [basic arithmetic: addition, subtraction, multiplication division, modulus e.t.c].
 
-![Screenshot](<img width="616" height="800" alt="image" src="https://github.com/user-attachments/assets/2039ef43-05d6-4d7c-b244-78f457c08ae2" />
+![Screenshot]( <img width="616" height="800" alt="Calc 2 - Result" src="https://github.com/user-attachments/assets/7113b848-5b60-4525-a0ae-5f20c6986458" />
+<img width="600" height="756" alt="Calc 3 - Modulus Result" src="https://github.com/user-attachments/assets/16fc124a-26e3-414f-b239-4acd83754df3" />
+
+
 )
 
 
