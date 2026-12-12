@@ -2,6 +2,38 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+It is A [web-based] calculator that performs [basic arithmetic: addition, subtraction, multiplication division, modulus e.t.c].
+
+![Screenshot](<img width="616" height="800" alt="image" src="https://github.com/user-attachments/assets/2039ef43-05d6-4d7c-b244-78f457c08ae2" />
+)
+
+
+
+## Features
+- [Basic operations]
+- [Clear / delete / decimal support, if built]
+- [Keyboard support or responsive layout, if built]
+
+## Tech Stack
+HTML, CSS, JavaScript [adjust if you used React or something else]
+
+## Run Locally
+```bash
+git clone https://github.com/his-masterpiece/Calculator.git
+cd Calculator
+```
+Open `index.html` in your browser [adjust if it needs a build step].
+
+## What I Learned
+- [e.g. DOM manipulation, handling button events, layout with Flexbox or Grid]
+
+## Author
+Samuel Adurasegun Adetu | [LinkedIn](https://www.linkedin.com/in/adurasegun-adetu-022a8a2aa/)
+
+
+
+
+
 ## Available Scripts
 
 In the project directory, you can run:
@@ -61,9 +93,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/m
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
 ### `npm run build` fails to minify
 
